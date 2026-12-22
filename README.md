@@ -1,51 +1,32 @@
-# Portfolio
+# Politique de confidentialité
 
-Portfolio personnel statique (HTML, CSS, JavaScript) prêt à être publié sur **GitHub Pages**.
-
-## Aperçu
-
-- Page unique avec sections : Accueil, À propos, Compétences, Projets, Contact
-- Design responsive (mobile / tablette / desktop)
-- Animations légères au scroll
-- Aucune dépendance à installer (icônes et polices chargées via CDN)
+Page web statique de **politique de confidentialité**, prête à être publiée sur **GitHub Pages**.
 
 ## Personnalisation
 
-Avant de publier, remplace les informations de placeholder :
+Remplace les informations de placeholder dans `index.html` :
 
-1. **Nom et textes** : dans `index.html`, remplace `Lionnel`, la description, la localisation, etc.
-2. **Email** : remplace `ton.email@example.com` dans `index.html` et dans `script.js` (variable `destination`).
-3. **Liens** : remplace `https://github.com/ton-pseudo` et `https://www.linkedin.com/in/ton-pseudo` par tes vrais liens.
-4. **Projets** : modifie les cartes dans la section `#projets` (titre, description, tags, lien GitHub).
-5. **Photo (optionnel)** : remplace le bloc `.avatar-placeholder` dans `index.html` par une balise `<img>`.
+- **Nom de l'application** (dans le header, le texte, le contact et le pied de page)
+- **Date de dernière mise à jour** (`#last-updated`)
+- **Email de contact** (`contact@example.com`)
+- **Site web** (`https://example.com`)
+- Le contenu des sections selon les pratiques réelles de ton application
 
 ## Mise en ligne sur GitHub Pages
 
-1. Crée un dépôt GitHub (par exemple `portfolio` ou `ton-pseudo.github.io`).
-2. Ajoute les fichiers et pousse-les sur la branche `main` :
+1. Pousse les fichiers sur la branche `main` de ton dépôt.
+2. Dans GitHub : **Settings** → **Pages** → **Build and deployment**.
+3. Source : *Deploy from a branch*.
+4. Branch : `main` / `/ (root)`.
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<ton-pseudo>/<nom-du-repo>.git
-   git push -u origin main
-   ```
-
-3. Dans GitHub : **Settings** → **Pages** → **Build and deployment** :
-   - Source : *Deploy from a branch*
-   - Branch : `main` / `/ (root)`
-4. Enregistre. Ton site sera disponible après quelques instants à l'adresse indiquée par GitHub.
-
-> Astuce : si le dépôt s'appelle exactement `<ton-pseudo>.github.io`, le site sera publié directement à la racine `https://<ton-pseudo>.github.io/`.
+La page sera disponible à l'URL fournie par GitHub.
 
 ## Structure
 
 ```text
 .
-├── index.html   # Contenu de la page
+├── index.html   # Contenu de la politique de confidentialité
 ├── style.css    # Styles
-├── script.js    # Interactions (menu, animations, formulaire)
+├── script.js    # Sommaire actif + année automatique
 └── README.md
 ```

@@ -3,396 +3,236 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Lionnel - Développeur logiciel">
-  <title>Lionnel | Portfolio</title>
+  <meta name="description" content="Politique de confidentialité de l'application.">
+  <title>Politique de confidentialité</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navigation -->
-  <header class="header" id="header">
-    <nav class="nav container">
-      <a href="#accueil" class="nav__logo">
-        <span class="logo-bracket">&lt;</span>Lionnel<span class="logo-bracket"> /&gt;</span>
+  <!-- Top bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Retour en haut">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 3l7 3v5c0 5-3 7.5-7 9-4-1.5-7-4-7-9V6l7-3z"/>
+            <path d="M9 12l2 2 4-5"/>
+          </svg>
+        </span>
+        <span class="brand__name">Nom de l'application</span>
       </a>
-      <button class="nav__toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav__menu" id="nav-menu">
-        <li><a href="#accueil" class="nav__link active">Accueil</a></li>
-        <li><a href="#apropos" class="nav__link">À propos</a></li>
-        <li><a href="#competences" class="nav__link">Compétences</a></li>
-        <li><a href="#projets" class="nav__link">Projets</a></li>
-        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
-      </ul>
-    </nav>
+      <div class="header-meta">
+        <span class="meta-pill">Document légal</span>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero" id="accueil">
-      <div class="hero__bg" aria-hidden="true">
-        <span class="blob blob--1"></span>
-        <span class="blob blob--2"></span>
-      </div>
-      <div class="container hero__content">
-        <p class="hero__eyebrow reveal">Bonjour, je suis</p>
-        <h1 class="hero__title reveal">
-          <span class="hero__name">Lionnel</span>
-          <span class="hero__role">Développeur <span class="typed" id="typed-text"></span><span class="cursor" aria-hidden="true">|</span></span>
-        </h1>
-        <p class="hero__description reveal">
-          Passionné par la création d'applications performantes et élégantes.
-          Je transforme des idées en solutions logicielles concrètes, du web au mobile.
+  <main id="top">
+    <!-- Hero / Title -->
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <p class="eyebrow">Informations légales</p>
+        <h1 class="page-title">Politique de confidentialité</h1>
+        <p class="page-lead">
+          Cette politique de confidentialité explique comment <strong>Nom de l'application</strong>
+          collecte, utilise, stocke et protège vos informations lorsque vous utilisez notre service.
         </p>
-        <div class="hero__actions reveal">
-          <a href="#projets" class="btn btn--primary">Voir mes projets</a>
-          <a href="#contact" class="btn btn--outline">Me contacter</a>
-        </div>
-        <div class="hero__stats reveal">
-          <div class="stat">
-            <span class="stat__number">6+</span>
-            <span class="stat__label">Langages</span>
+        <div class="page-meta">
+          <div class="page-meta__item">
+            <span class="page-meta__label">Dernière mise à jour</span>
+            <span class="page-meta__value" id="last-updated">22 décembre 2026</span>
           </div>
-          <div class="stat">
-            <span class="stat__number">6+</span>
-            <span class="stat__label">Frameworks</span>
+          <div class="page-meta__item">
+            <span class="page-meta__label">Responsable</span>
+            <span class="page-meta__value">Nom de l'application</span>
           </div>
-          <div class="stat">
-            <span class="stat__number">∞</span>
-            <span class="stat__label">Curiosité</span>
-          </div>
-        </div>
-      </div>
-      <a href="#apropos" class="hero__scroll" aria-label="Défiler vers la section À propos">
-        <span>Défiler</span>
-        <svg width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true">
-          <path d="M8 4v14m0 0l-5-5m5 5l5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-        </svg>
-      </a>
-    </section>
-
-    <!-- About -->
-    <section class="section" id="apropos">
-      <div class="container about">
-        <div class="about__visual reveal">
-          <div class="about__avatar">
-            <div class="avatar-placeholder">
-              <span class="avatar-initials">L</span>
-            </div>
-            <div class="about__badge">
-              <span class="badge-dot"></span>
-              Disponible
-            </div>
-          </div>
-        </div>
-        <div class="about__content reveal">
-          <p class="section__eyebrow">À propos</p>
-          <h2 class="section__title">Un développeur curieux et polyvalent</h2>
-          <p class="about__text">
-            Je suis un développeur passionné par l'informatique et la résolution de problèmes.
-            Mon parcours m'a permis d'explorer différents langages et frameworks, du développement
-            web au développement mobile et backend.
-          </p>
-          <p class="about__text">
-            J'aime apprendre de nouvelles technologies et concevoir des solutions propres,
-            maintenables et utiles. Ce portfolio présente mes compétences et les projets
-            sur lesquels j'ai travaillé.
-          </p>
-          <div class="about__details">
-            <div class="detail">
-              <span class="detail__label">Nom</span>
-              <span class="detail__value">Lionnel</span>
-            </div>
-            <div class="detail">
-              <span class="detail__label">Profil</span>
-              <span class="detail__value">Développeur logiciel</span>
-            </div>
-            <div class="detail">
-              <span class="detail__label">Localisation</span>
-              <span class="detail__value">À compléter</span>
-            </div>
-            <div class="detail">
-              <span class="detail__label">Disponibilité</span>
-              <span class="detail__value detail__value--accent">Ouvert aux opportunités</span>
-            </div>
-          </div>
-          <a href="#contact" class="btn btn--primary">Travaillons ensemble</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section section--alt" id="competences">
-      <div class="container">
-        <div class="section__header reveal">
-          <p class="section__eyebrow">Compétences</p>
-          <h2 class="section__title">Technologies &amp; outils</h2>
-          <p class="section__subtitle">
-            Les langages et frameworks que j'utilise pour donner vie à mes projets.
-          </p>
-        </div>
-
-        <div class="skills-group reveal">
-          <h3 class="skills-group__title">
-            <span class="skills-group__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </span>
-            Langages &amp; Technologies
-          </h3>
-          <div class="skills-grid">
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">JavaScript</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">Python</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">Java</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">C#</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">C++</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">Node.js</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="skills-group reveal">
-          <h3 class="skills-group__title">
-            <span class="skills-group__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
-            </span>
-            Frameworks &amp; Librairies
-          </h3>
-          <div class="skills-grid">
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="" width="40" height="40" loading="lazy" class="icon-invert">
-              </div>
-              <span class="skill-card__name">Django</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="" width="40" height="40" loading="lazy" class="icon-invert">
-              </div>
-              <span class="skill-card__name">Next.js</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">Angular</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">React Native</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">.NET Core</span>
-            </div>
-            <div class="skill-card">
-              <div class="skill-card__icon">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/entityframeworkcore/entityframeworkcore-original.svg" alt="" width="40" height="40" loading="lazy">
-              </div>
-              <span class="skill-card__name">Entity Framework</span>
-            </div>
+          <div class="page-meta__item">
+            <span class="page-meta__label">Contact</span>
+            <span class="page-meta__value"><a class="inline-link" href="mailto:contact@example.com">contact@example.com</a></span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects -->
-    <section class="section" id="projets">
-      <div class="container">
-        <div class="section__header reveal">
-          <p class="section__eyebrow">Projets</p>
-          <h2 class="section__title">Ce que j'ai construit</h2>
-          <p class="section__subtitle">
-            Une sélection de projets qui illustrent mes compétences. D'autres sont disponibles sur mon GitHub.
-          </p>
-        </div>
+    <!-- Content -->
+    <section class="policy">
+      <div class="container policy__layout">
+        <!-- Table of contents -->
+        <aside class="toc" aria-label="Sommaire">
+          <div class="toc__card">
+            <p class="toc__title">Sommaire</p>
+            <nav>
+              <ol class="toc__list">
+                <li><a class="toc__link" href="#introduction">Introduction</a></li>
+                <li><a class="toc__link" href="#donnees-collectees">Données collectées</a></li>
+                <li><a class="toc__link" href="#utilisation">Utilisation des données</a></li>
+                <li><a class="toc__link" href="#partage">Partage des données</a></li>
+                <li><a class="toc__link" href="#securite">Sécurité des données</a></li>
+                <li><a class="toc__link" href="#conservation">Conservation des données</a></li>
+                <li><a class="toc__link" href="#droits">Vos droits</a></li>
+                <li><a class="toc__link" href="#enfants">Confidentialité des enfants</a></li>
+                <li><a class="toc__link" href="#modifications">Modifications</a></li>
+                <li><a class="toc__link" href="#contact">Nous contacter</a></li>
+              </ol>
+            </nav>
+          </div>
+        </aside>
 
-        <div class="projects-grid">
-          <article class="project-card reveal">
-            <div class="project-card__top">
-              <div class="project-card__icon" aria-hidden="true">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
-              </div>
-              <div class="project-card__links">
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Voir le code sur GitHub">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.013-1.737-2.782.62-3.369-1.37-3.369-1.37-.454-1.184-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2z"/></svg>
-                </a>
-              </div>
-            </div>
-            <h3 class="project-card__title">Application Web Full-Stack</h3>
-            <p class="project-card__description">
-              Une application web complète avec authentification, gestion de données et interface responsive.
-              Conçue pour être robuste et facile à maintenir.
+        <!-- Policy body -->
+        <article class="policy__content">
+          <section class="policy-section" id="introduction">
+            <p class="section-number">01</p>
+            <h2>Introduction</h2>
+            <p>
+              Bienvenue sur <strong>Nom de l'application</strong>. Nous accordons une grande importance à la
+              protection de votre vie privée. La présente politique a pour objectif de vous informer de manière
+              claire et transparente sur la façon dont nous traitons vos données personnelles lorsque vous
+              utilisez notre application ou notre site web.
             </p>
-            <ul class="project-card__tags">
-              <li>Django</li>
-              <li>Python</li>
-              <li>JavaScript</li>
-            </ul>
-          </article>
+            <p>
+              En utilisant notre service, vous acceptez les pratiques décrites dans cette politique de
+              confidentialité. Si vous n'êtes pas d'accord avec ces conditions, nous vous invitons à ne pas
+              utiliser notre service.
+            </p>
+          </section>
 
-          <article class="project-card reveal">
-            <div class="project-card__top">
-              <div class="project-card__icon" aria-hidden="true">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="9" y1="18" x2="15" y2="18"/></svg>
+          <section class="policy-section" id="donnees-collectees">
+            <p class="section-number">02</p>
+            <h2>Données collectées</h2>
+            <p>Selon votre utilisation du service, nous pouvons collecter les types de données suivants :</p>
+            <ul class="policy-list">
+              <li><strong>Informations que vous fournissez :</strong> nom, adresse e-mail, numéro de téléphone ou toute autre information que vous nous communiquez volontairement.</li>
+              <li><strong>Données d'utilisation :</strong> informations sur la manière dont vous utilisez l'application (pages consultées, fonctionnalités utilisées, durée d'utilisation).</li>
+              <li><strong>Informations sur l'appareil :</strong> modèle de l'appareil, système d'exploitation, identifiants uniques, adresse IP et informations de connexion.</li>
+              <li><strong>Données techniques :</strong> journaux d'erreurs, rapports de performance et données de diagnostic nécessaires au bon fonctionnement du service.</li>
+            </ul>
+            <p>
+              Nous collectons uniquement les données nécessaires au fonctionnement et à l'amélioration de notre service.
+            </p>
+          </section>
+
+          <section class="policy-section" id="utilisation">
+            <p class="section-number">03</p>
+            <h2>Utilisation des données</h2>
+            <p>Les données collectées peuvent être utilisées pour :</p>
+            <ul class="policy-list">
+              <li>Fournir, exploiter et maintenir notre service ;</li>
+              <li>Améliorer, personnaliser et développer nos fonctionnalités ;</li>
+              <li>Répondre à vos demandes et vous fournir une assistance ;</li>
+              <li>Vous envoyer des informations importantes liées au service (mises à jour, notifications de sécurité, etc.) ;</li>
+              <li>Détecter, prévenir et traiter les problèmes techniques ou les usages abusifs.</li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="partage">
+            <p class="section-number">04</p>
+            <h2>Partage des données</h2>
+            <p>
+              Nous ne vendons pas vos données personnelles. Nous pouvons partager certaines informations
+              uniquement dans les cas suivants :
+            </p>
+            <ul class="policy-list">
+              <li><strong>Prestataires de services :</strong> avec des partenaires techniques qui nous aident à exploiter le service (hébergement, analyse, support), dans la limite nécessaire à leurs missions.</li>
+              <li><strong>Obligations légales :</strong> si la loi l'exige ou en réponse à une demande valide d'une autorité publique.</li>
+              <li><strong>Protection de nos droits :</strong> pour protéger les droits, la sécurité et les biens de nos utilisateurs ou de notre organisation.</li>
+            </ul>
+          </section>
+
+          <section class="policy-section" id="securite">
+            <p class="section-number">05</p>
+            <h2>Sécurité des données</h2>
+            <p>
+              Nous mettons en œuvre des mesures techniques et organisationnelles raisonnables pour protéger vos
+              données personnelles contre l'accès non autorisé, la perte, la modification ou la divulgation.
+            </p>
+            <p>
+              Toutefois, aucune méthode de transmission sur Internet ni aucun système de stockage électronique
+              n'est totalement sécurisé. Nous ne pouvons donc pas garantir une sécurité absolue.
+            </p>
+          </section>
+
+          <section class="policy-section" id="conservation">
+            <p class="section-number">06</p>
+            <h2>Conservation des données</h2>
+            <p>
+              Nous conservons vos données personnelles uniquement pendant la durée nécessaire aux finalités
+              pour lesquelles elles ont été collectées, ou conformément aux obligations légales applicables.
+              Lorsque les données ne sont plus nécessaires, elles sont supprimées ou anonymisées.
+            </p>
+          </section>
+
+          <section class="policy-section" id="droits">
+            <p class="section-number">07</p>
+            <h2>Vos droits</h2>
+            <p>Selon la législation applicable, vous pouvez disposer des droits suivants :</p>
+            <ul class="policy-list">
+              <li><strong>Droit d'accès :</strong> obtenir une copie des données personnelles que nous détenons à votre sujet.</li>
+              <li><strong>Droit de rectification :</strong> demander la correction de données inexactes ou incomplètes.</li>
+              <li><strong>Droit de suppression :</strong> demander la suppression de vos données personnelles, sous réserve des obligations légales.</li>
+              <li><strong>Droit d'opposition :</strong> vous opposer à certains traitements de vos données.</li>
+              <li><strong>Droit de retrait du consentement :</strong> retirer votre consentement à tout moment lorsque le traitement repose sur celui-ci.</li>
+            </ul>
+            <p>
+              Pour exercer vos droits, contactez-nous à l'adresse indiquée dans la section « Nous contacter ».
+            </p>
+          </section>
+
+          <section class="policy-section" id="enfants">
+            <p class="section-number">08</p>
+            <h2>Confidentialité des enfants</h2>
+            <p>
+              Notre service ne s'adresse pas aux enfants de moins de 13 ans (ou l'âge minimum requis par la loi
+              applicable dans votre pays). Nous ne collectons pas sciemment de données personnelles auprès
+              d'enfants. Si vous pensez qu'un enfant nous a fourni des informations personnelles, veuillez
+              nous contacter afin que nous puissions prendre les mesures appropriées.
+            </p>
+          </section>
+
+          <section class="policy-section" id="modifications">
+            <p class="section-number">09</p>
+            <h2>Modifications de cette politique</h2>
+            <p>
+              Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Toute modification
+              sera publiée sur cette page avec une nouvelle date de « Dernière mise à jour ». Nous vous encourageons
+              à consulter régulièrement cette page pour rester informé.
+            </p>
+          </section>
+
+          <section class="policy-section policy-section--contact" id="contact">
+            <p class="section-number">10</p>
+            <h2>Nous contacter</h2>
+            <p>
+              Si vous avez des questions concernant cette politique de confidentialité ou le traitement de vos
+              données, vous pouvez nous contacter :
+            </p>
+            <div class="contact-card">
+              <div class="contact-card__row">
+                <span class="contact-card__label">Application</span>
+                <span class="contact-card__value">Nom de l'application</span>
               </div>
-              <div class="project-card__links">
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Voir le code sur GitHub">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.013-1.737-2.782.62-3.369-1.37-3.369-1.37-.454-1.184-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2z"/></svg>
-                </a>
+              <div class="contact-card__row">
+                <span class="contact-card__label">Email</span>
+                <span class="contact-card__value"><a class="inline-link" href="mailto:contact@example.com">contact@example.com</a></span>
+              </div>
+              <div class="contact-card__row">
+                <span class="contact-card__label">Site web</span>
+                <span class="contact-card__value"><a class="inline-link" href="https://example.com" target="_blank" rel="noopener noreferrer">https://example.com</a></span>
               </div>
             </div>
-            <h3 class="project-card__title">Application Mobile</h3>
-            <p class="project-card__description">
-              Une application mobile multiplateforme offrant une expérience utilisateur fluide,
-              avec une interface moderne et intuitive.
-            </p>
-            <ul class="project-card__tags">
-              <li>React Native</li>
-              <li>JavaScript</li>
-              <li>Node.js</li>
-            </ul>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-card__top">
-              <div class="project-card__icon" aria-hidden="true">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 12v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-7"/></svg>
-              </div>
-              <div class="project-card__links">
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="Voir le code sur GitHub">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.013-1.737-2.782.62-3.369-1.37-3.369-1.37-.454-1.184-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2z"/></svg>
-                </a>
-              </div>
-            </div>
-            <h3 class="project-card__title">API &amp; Backend</h3>
-            <p class="project-card__description">
-              Une API REST structurée avec gestion de base de données, logique métier claire
-              et bonnes pratiques de développement.
-            </p>
-            <ul class="project-card__tags">
-              <li>.NET Core</li>
-              <li>C#</li>
-              <li>Entity Framework</li>
-            </ul>
-          </article>
-        </div>
-
-        <p class="projects-note reveal">
-          <span aria-hidden="true">✦</span>
-          Ces cartes sont des exemples — remplace-les par tes vrais projets (titre, description, lien GitHub).
-        </p>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section section--alt" id="contact">
-      <div class="container contact">
-        <div class="contact__intro reveal">
-          <p class="section__eyebrow">Contact</p>
-          <h2 class="section__title">Entrons en contact</h2>
-          <p class="contact__text">
-            Tu as un projet, une opportunité ou simplement une question ?
-            N'hésite pas à me contacter. Je serai ravi d'échanger avec toi.
-          </p>
-          <div class="contact__channels">
-            <a class="channel" href="mailto:ton.email@example.com">
-              <span class="channel__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="M22 6l-10 7L2 6"/></svg>
-              </span>
-              <span>
-                <span class="channel__label">Email</span>
-                <span class="channel__value">ton.email@example.com</span>
-              </span>
-            </a>
-            <a class="channel" href="https://github.com/ton-pseudo" target="_blank" rel="noopener noreferrer">
-              <span class="channel__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.59 2 12.253c0 4.515 2.865 8.342 6.839 9.693.5.095.682-.221.682-.492 0-.242-.009-.885-.013-1.737-2.782.62-3.369-1.37-3.369-1.37-.454-1.184-1.11-1.5-1.11-1.5-.908-.637.069-.624.069-.624 1.003.072 1.531 1.056 1.531 1.056.892 1.566 2.341 1.114 2.91.852.091-.662.35-1.114.636-1.37-2.22-.259-4.555-1.139-4.555-5.07 0-1.12.39-2.036 1.03-2.754-.103-.26-.447-1.303.098-2.716 0 0 .84-.275 2.75 1.052A9.38 9.38 0 0 1 12 7.96c.85.004 1.705.118 2.504.346 1.909-1.327 2.748-1.052 2.748-1.052.546 1.413.202 2.456.1 2.716.64.718 1.028 1.634 1.028 2.754 0 3.941-2.339 4.808-4.566 5.062.359.318.679.944.679 1.902 0 1.373-.012 2.48-.012 2.816 0 .273.18.591.688.491C19.138 20.592 22 16.767 22 12.253 22 6.59 17.523 2 12 2z"/></svg>
-              </span>
-              <span>
-                <span class="channel__label">GitHub</span>
-                <span class="channel__value">github.com/ton-pseudo</span>
-              </span>
-            </a>
-            <a class="channel" href="https://www.linkedin.com/in/ton-pseudo" target="_blank" rel="noopener noreferrer">
-              <span class="channel__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-              </span>
-              <span>
-                <span class="channel__label">LinkedIn</span>
-                <span class="channel__value">linkedin.com/in/ton-pseudo</span>
-              </span>
-            </a>
-          </div>
-        </div>
-
-        <form class="contact__form reveal" id="contact-form" novalidate>
-          <div class="form-group">
-            <label for="name">Nom</label>
-            <input type="text" id="name" name="name" placeholder="Votre nom" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--full">
-            Envoyer le message
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="vertical-align:-3px;margin-left:6px"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
-          </button>
-          <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
-        </form>
+          </section>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p class="footer__brand">
-        <span class="logo-bracket">&lt;</span>Lionnel<span class="logo-bracket"> /&gt;</span>
-      </p>
-      <p class="footer__copy">&copy; <span id="year"></span> Lionnel. Conçu avec HTML, CSS &amp; JavaScript.</p>
-      <a href="#accueil" class="footer__top" aria-label="Retour en haut">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
-      </a>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-left">&copy; <span id="year"></span> Nom de l'application. Tous droits réservés.</p>
+      <div class="footer-links">
+        <a href="#top" class="footer-link">Retour en haut</a>
+      </div>
     </div>
   </footer>
 
